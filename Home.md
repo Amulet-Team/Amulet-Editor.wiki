@@ -1,0 +1,3 @@
+Amulet Editor is a tool designed to edit Minecraft Bedrock and Java Edition worlds. It supports any version of Minecraft since Java 1.12 / Bedrock 1.7 and will run on Windows, Linux, and macOS.
+
+This wiki intends to detail the various changes coming to the editor in preparation for a version 1.0 release. This release includes a full rework of the user interface that should allow for far more flexibility in the kinds of tools that Amulet can support.
